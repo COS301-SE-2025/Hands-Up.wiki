@@ -1,3 +1,1 @@
-<div align="center">
-  <em>Hands UP by TKMDT</em>
-</div>
+<div align="center">Hands UP by TKMDT</div>
