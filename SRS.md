@@ -3,8 +3,12 @@ Imagine you are in a busy shopping centre and someone tries to get your attentio
 
 Hands UP is an innovative application that bridges the communication gap between signers and non-signers. Using advanced AI technology, the application detects and translates sign language in real-time through the device's camera, converting signs into both text and spoken language without significant delays. Beyond translation, it also serves as an interactive learning platform with structured lessons and immediate feedback on signing accuracy.
 
+--- 
+
 # Domain Model 
 <img src="Domain_Model.png" alt="Domain Model" width="800"/>
+
+---
 
 # User Stories
 >_Note: A **user** refers to anyone using the application, while a **learner** specifically refers to someone who has created an account._
@@ -22,8 +26,12 @@ Hands UP is an innovative application that bridges the communication gap between
 |<u>Translate Phrases</u><br>As a user,<br>I want to sign short and commonly used phrases<br>So that they can be translated into spoken and written language in real time | - System recognises the signs from the input<br>- Signs are translated accurately<br>- Signs are translated in real time<br>- Translated signs are output as text and audio<br>- Output matches the intended meaning | The phrases I have signed are accurately translated and displayed immediately. |
 |<u>Translate Sentences</u><br>As a user,<br>I want to sign full sentences<br>So that they can be translated into spoken and written language in real time | - System recognises the signs from the input<br>- Signs are translated accurately<br>- Signs are translated in real time<br>- Translated signs are output as text and audio<br>- Output matches the intended meaning | The sentences I have signed are accurately translated and displayed immediately. |
 
+---
+
 # Use Case Diagram 
 <img src="Use_Case.png" alt="Use Case Diagram" width="600"/>
+
+---
 
 # Functional Requirements
 **FR 1:** Application must allow user profile creation and customization  
@@ -61,6 +69,8 @@ Hands UP is an innovative application that bridges the communication gap between
 &nbsp;&nbsp;&nbsp;&nbsp;**FR 8.1:** The game should include challenges  
 &nbsp;&nbsp;&nbsp;&nbsp;**FR 8.2:** Scores awarded should contribute to overall learner progress  
 &nbsp;&nbsp;&nbsp;&nbsp;**FR 8.3:** Users should be able to replay the game at anytime  
+
+---
 
 # Architectural Requirements 
 
@@ -112,6 +122,7 @@ All technologies must be open-source or free-tier friendly. Preference for Googl
 **Dataset Limitations**
 For the initial phase of the project, we will use publicly available datasets such as the Sign Language MNIST and ASL alphabet datasets available on Kaggle. These datasets cover basic static hand gestures for American Sign Language (ASL).
 
+---
 # Technology Requirements
 **1. Artificial Intelligence & Machine Learning**  
 &nbsp;&nbsp;&nbsp;&nbsp;**1.1** The model must be capable of detecting, interpreting and translating hand gestures into text and speech in real time.  
@@ -140,4 +151,14 @@ For the initial phase of the project, we will use publicly available datasets su
 
 **6. Continuous Integration and Delivery**  
 &nbsp;&nbsp;&nbsp;&nbsp;**6.1** The development workflow must support automated testing, building and deployment for all system components.  
-&nbsp;&nbsp;&nbsp;&nbsp;**6.2** The system must ensure consistent and reliable updates with minimal downtime.  
+&nbsp;&nbsp;&nbsp;&nbsp;**6.2** The system must ensure consistent and reliable updates with minimal downtime. 
+
+---
+# Service Contract
+# Service Contract
+
+| **Service Name** | **Operations**             | **Inputs**                      | **Outputs**                                                                 | **PreConditions**                        | **PostConditions**                              | **Errors**                                                  |
+|------------------|----------------------------|----------------------------------|-----------------------------------------------------------------------------|------------------------------------------|--------------------------------------------------|-------------------------------------------------------------|
+| UserProgress     | getLearningProgress(username) | Username (String, required)     | Learning Stats object (lessonsCompleted, streak, signsLearned, currentLevel) | Username must exist in the system        | Returns the correct user's learning progress    | 404 if username not found, 400 if username not provided     |
+| UserProgress | updateUserProgress(username) | Username (String, required) & Learning Stats object (lessonsCompleted, signsLearned, streak, currentLevel) | Successful update response | Username must exist in the system | Learning stats updated in the database | 404 if username not found, 400 if username and learning stats not provided 
+
