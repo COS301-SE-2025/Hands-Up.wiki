@@ -155,7 +155,6 @@ For the initial phase of the project, we will use publicly available datasets su
 
 ---
 # Service Contract
-# Service Contract
 
 | **Service Name** | **Operations**             | **Inputs**                      | **Outputs**                                                                 | **PreConditions**                        | **PostConditions**                              | **Errors**                                                  |
 |------------------|----------------------------|----------------------------------|-----------------------------------------------------------------------------|------------------------------------------|--------------------------------------------------|-------------------------------------------------------------|
