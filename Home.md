@@ -6,6 +6,7 @@ Here you will find everything you need to understand and use the application.
 ## 📐 Planning & Design 
 - [Software Requirements Specification](SRS)
 - [Service Contracts](Service_Contract)
+- [Wireframes & Mockups](Wireframes_Mockups)
 
 ## 🛠 Usage
 - [Installation Guide]()

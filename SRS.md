@@ -6,7 +6,7 @@ Hands UP is an innovative application that bridges the communication gap between
 --- 
 
 # Domain Model 
-<img src="Domain_Model.png" alt="Domain Model" width="800"/>
+<img src="Images/Domain_Model.png" alt="Domain Model" width="800"/>
 
 ---
 
@@ -29,7 +29,7 @@ Hands UP is an innovative application that bridges the communication gap between
 ---
 
 # Use Case Diagram 
-<img src="Use_Case.png" alt="Use Case Diagram" width="600"/>
+<img src="Images/Use_Case.png" alt="Use Case Diagram" width="600"/>
 
 ---
 
