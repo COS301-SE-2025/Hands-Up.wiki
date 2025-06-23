@@ -6,7 +6,7 @@ Hands UP is an innovative application that bridges the communication gap between
 --- 
 
 # Domain Model 
-<img src="" alt="Domain Model" width="800"/>
+<img src="Images/Domain_Model_2.png" alt="Domain Model" width="800"/>
 
 ---
 
@@ -34,7 +34,7 @@ Hands UP is an innovative application that bridges the communication gap between
 ---
 
 # Use Case Diagram 
-<img src="" alt="Use Case Diagram" width="600"/>
+<img src="Images/Use_Case_2.png" alt="Use Case Diagram" width="600"/>
 
 ---
 
@@ -94,5 +94,55 @@ Hands UP is an innovative application that bridges the communication gap between
 
 ---
 # Technology Choices
+
+## 1. Database
+A relational, SQL database is needed to store structured data such as user details, learning curriculum, lessons, user progress and user results for each lesson. A relational database ensures data consistency through relationships and constraints, making it easier to manage and query complex data.
+
+| PostgreSQL | MySQL | Oracle Database | 
+|------------|-------|-----------------|
+| <u>Pros:</u> Open source, can handle complex queries and relationships, strong ACID compliance. <br><u>Cons:</u> Slightly more setup required than MySQL. | <u>Pros:</u> Easy to setup and learn, good performance for reading data, well supported on most hosting services. <br><u>Cons:</u> Slightly weaker transaction handling compared to PostgreSQL. | <u>Pros:</u> very powerful and reliable for huge systems, ACID compliant. <br><u>Cons:</u> Expensive and requires licensing, less commonly used with Javascript. |
+
+**Final Choice: PostgreSQL**<br>
+<u>Justification:</u> Handles structured and relational data very well, which fits the basic need. It has strong ACID compliance to ensure that all data stays consistent and reliable. Integrates easily with Node.js and Python, making data access and management smooth. It is widely supported by various hosting platforms, which makes deployment, scaling, and maintenance easier in the long run. 
+
+## 2. AI Model 
+The AI model takes in images and videos of sign language and processes them to recognise the signs being shown. It then translates these signs into text. The model should be accurate, efficient and scalable to allow multiple sign languages.
+
+| Javascript | Java | Python |
+|------------|------|--------|
+| <u>Pros:</u> Runs directly in the browser, models can run on any device, useful for real-time AI models. <br><u>Cons:</u> Not suitable for high-performance or complex AI models involving heavy image/video processing. | <u>Pros:</u> Good for large scale systems. <br><u>Cons:</u> Limited AI/ML libraries for computer vision. | <u>Pros:</u> Best AI/ML support for computer vision and deep learning, offers a wide range of libraries for image/video processing, simplifies model training and testing. <br><u>Cons:</u> Slower runtime. |
+
+**Final Choice: Python**<br>
+<u>Justification</u> Offers many libraries and frameworks for training and evaluating models. Works well with TensorFlow, OpenCV and MediaPipe for data preprocessing, training, and visualisation, therefore making it easier to build a custom CNN with high accuracy.
+
+## 3. Frontend
+The frontend will be a Progressive Web App (PWA) that allows users to translate sign language to text and learn sign language. The UI should be easy to use, consistent and responsive across different devices.
+
+| Plain HTML & CSS | React | Vue.js |
+|------------------|-------|--------|
+| <u>Pros:</u> full control over the app’s behaviour, lightweight and fast to load. <br><u>Cons:</u> Slower development, harder to maintain and scale. | <u>Pros:</u> Good for consistency across devices, provides UI components, supports PWAs, works well with real-time features like camera access. <br><u>Cons:</u> Code can get a bit long and complicated if not organized well. | <u>Pros:</u> Easy and fast setup, tools for managing app data, built-in PWA plugin. <br><u>Cons:</u> Does not have as many UI libraries as React, might not be to handle complex features or multiple users. |
+
+**Final Choice: React**<br>
+<u>Justification:</u> Makes building a responsive and easy-to-use app across different devices straightforward. It has lots of ready-made UI components, which helps speed up development. Support for PWAs means the app can work offline and be installed easily. Additionally, it handles real-time features like camera access well, which is important for translating sign language live.
+
+## 4. Backend 
+The backend will handle data processing, model inference and user management. The backend will translate sign language into text using the AI model, manage user profiles and progress, provide a sign language learning curriculum and retrieve translation and learning data. The backend needs to be reliable, scalable, and fast enough to process data in real-time or near real-time, ensuring smooth user interaction.
+
+| Node.js | Python (FastAPI) | Java (Spring Boot) |
+|---------|------------------|--------------------|
+| <u>Pros:</u> Works well with React frontend since both use Javascript, can handle many concurrent users and real-time interactions, efficient data handling through database libraries, can call Python AI model for inference. <br><u>Cons:</u> Not ideal for local AI tasks. | <u>Pros:</u> Direct integration with Python AI model, high performance and easy API building, can handle multiple simultaneous requests. <br><u>Cons:</u> Scaling to very large user bases may require additional setup. | <u>Pros:</u> Very scalable for large systems, strong type safety and reliability, support for structured data handling and user management. <br><u>Cons:</u> integrating Python AI model requires separate services and increased overhead, more setup required than other two options. |
+
+**Final Choice: Node.js**<br>
+<u>Justification</u> Makes development and data sharing between frontend and backend easier. Handles many users and real-time interactions smoothly, which fits the need for fast and responsive user experience. Has a strong environment for building APIs and working with PostgreSQL. Since the AI model is built in Python, Node.js can easily integrate with it by calling the FastAPI service when model inference is needed, keeping the system modular and flexible for future updates.
+
+## 5. Hosting 
+The system will be hosted on a cloud platform to ensure scalability, reliability and easy access for users across different devices. Since the application is a PWA, hosting must support fast, responsive loading and allow features like offline access and real-time updates. The hosting solution should provide high availability, data security, and the ability to scale as the number of users and system complexity grows.
+
+| AWS | Google Cloud Platform | Microsoft Azure | 
+|-----|-----------------------|-----------------|
+| <u>Pros:</u> Huge range of services, many data centers ensuring low latency and high availability, offers free tier. <br><u>Cons:</u> Complex to set up and learn for beginners. | <u>Pros:</u> Great integration with AL/ML tools, simple interface, strong support for containerized apps. <br><u>Cons:</u> Only offers 3 months 'free'. | <u>Pros:</u> Strong integration with Microsoft tools, wide range of services for AI, database and app hosting. <br><u>Cons:</u> Difficult to learn, expensive, not as advanced as AWS or GCP. |
+
+**Final Choice: AWS**<br>
+<u>Justification</u> Offers a wide range of reliable and scalable services that fit the app’s needs. It supports running the Python AI model, Node.js backend, and PostgreSQL database smoothly. Has a global network of data centers, which helps keep the app fast and available to users. It offers tools for security, monitoring and scaling to make managing the system easier as it grows. Although it can be complex, its flexibility and comprehensive features make it ideal for hosting the application.
 
 ---
