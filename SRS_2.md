@@ -94,7 +94,23 @@ Hands UP is an innovative application that bridges the communication gap between
 
 ## Architectural Design Strategy 
 
+**Design Strategy: Decomposition**<br>
+<u>Justification:</u> Our system focuses on three core functionalities: real-time sign language translation, interactive learning with feedback and progress tracking. The decomposition design strategy allows us to break down these core functionalities into smaller, manageable and well-defined components. This approach enhances clarity, simplifies implementation and makes the overall system easier to test and maintain over time.
+
 ## Architectural Style
+>_Note: At this stage of the project, our top two architectural style choices are Layered Architecture and Hexagonal Architecture. A final decision between the two will be made as development progresses._
+
+**Layered Architecture**<br>
+This architecture structures the system into separate layers that are each responsible for a specific concern. 
+Within the Hands UP system, the *Presentation Layer* would handle the user interface, including displaying translation results and managing the sign language learning curriculum. 
+The *Application Layer* would process the core logic such as handling user inputs, communicating with the AI model for real-time sign translation, and managing the lesson flow for the learning curriculum. 
+The *Data Access Layer* would be responsible for storing and retrieving data, including user details and learning progress records. 
+
+**Hexagonal Architecture**<br>
+This architecture allows loosely-coupled, interchangeable components to interact with the system through ports and adapters. 
+Within the Hands UP system, the *core application* would include the main logic for both the sign language translation and the learning curriculum. 
+The *primary ports* would provide interfaces for handling camera input, accessing the remote AI model, managing user progress, handling session management and interacting with the user interface. 
+The corresponding *adapters* would include the browser-based camera API adapter, the AI model adapter, the UI adapter, the database adapter , and the session storage adapter (for managing cookies).
 
 ## Architectural Quality Requirements
 >_Note: Quality requirements are ordered from highest to lowest priority._
