@@ -92,10 +92,49 @@ Hands UP is an innovative application that bridges the communication gap between
 
 # Architectural Requirements 
 
+## Architectural Design Strategy 
+
+## Architectural Style
+
+## Architectural Quality Requirements
+>_Note: Quality requirements are ordered from highest to lowest priority._
+
+### Usability 
+
+### Performance
+
+### Availability 
+
+### Security 
+
+### Maintainability 
+
+## Architectural Design and Pattern
+
+## Architectural Constraints
+
+### Client Requirement Constraints
+1. **Progressive Web App (PWA):** Must support offline functionality and provide an app-like user experience.
+2. **Real-Time Translation:** Response time must not exceed 200ms.
+3. **Cross-Device Compatibility:** Accessible via all modern browsers on desktop and mobile devices.
+4. **Zero Setup:** No additional installation or configuration required; the app must be usable immediately upon access.
+
+### Deployment Constraints
+1. **Budget Restriction:** Must use free-tier or open-source solutions.
+2. **Cloud-First Approach:** All services must be remotely hosted.
+3. **High Availability:** App must maintain at least 99% uptime.
+4. **Web-Only Platform:** No native mobile apps; browser-based only.
+
+### Technical Constraints
+1. **Camera Access:** Exclusively through browser based APIs.
+2. **AI/ML Model:** Must be hosted remotely.
+3. **Security Compliance:** Must adhere to industry-standard security and privacy regulations.
+4. **Performance:** Must support concurrent usage by multiple users without performance degradation.
+
 ---
 # Technology Choices
 
-## 1. Database
+### 1. Database
 A relational, SQL database is needed to store structured data such as user details, learning curriculum, lessons, user progress and user results for each lesson. A relational database ensures data consistency through relationships and constraints, making it easier to manage and query complex data.
 
 | PostgreSQL | MySQL | Oracle Database | 
@@ -105,7 +144,7 @@ A relational, SQL database is needed to store structured data such as user detai
 **Final Choice: PostgreSQL**<br>
 <u>Justification:</u> Handles structured and relational data very well, which fits the basic need. It has strong ACID compliance to ensure that all data stays consistent and reliable. Integrates easily with Node.js and Python, making data access and management smooth. It is widely supported by various hosting platforms, which makes deployment, scaling, and maintenance easier in the long run. 
 
-## 2. AI Model 
+### 2. AI Model 
 The AI model takes in images and videos of sign language and processes them to recognise the signs being shown. It then translates these signs into text. The model should be accurate, efficient and scalable to allow multiple sign languages.
 
 | Javascript | Java | Python |
@@ -115,7 +154,7 @@ The AI model takes in images and videos of sign language and processes them to r
 **Final Choice: Python**<br>
 <u>Justification</u> Offers many libraries and frameworks for training and evaluating models. Works well with TensorFlow, OpenCV and MediaPipe for data preprocessing, training, and visualisation, therefore making it easier to build a custom CNN with high accuracy.
 
-## 3. Frontend
+### 3. Frontend
 The frontend will be a Progressive Web App (PWA) that allows users to translate sign language to text and learn sign language. The UI should be easy to use, consistent and responsive across different devices.
 
 | Plain HTML & CSS | React | Vue.js |
@@ -125,7 +164,7 @@ The frontend will be a Progressive Web App (PWA) that allows users to translate 
 **Final Choice: React**<br>
 <u>Justification:</u> Makes building a responsive and easy-to-use app across different devices straightforward. It has lots of ready-made UI components, which helps speed up development. Support for PWAs means the app can work offline and be installed easily. Additionally, it handles real-time features like camera access well, which is important for translating sign language live.
 
-## 4. Backend 
+### 4. Backend 
 The backend will handle data processing, model inference and user management. The backend will translate sign language into text using the AI model, manage user profiles and progress, provide a sign language learning curriculum and retrieve translation and learning data. The backend needs to be reliable, scalable, and fast enough to process data in real-time or near real-time, ensuring smooth user interaction.
 
 | Node.js | Python (FastAPI) | Java (Spring Boot) |
@@ -135,7 +174,7 @@ The backend will handle data processing, model inference and user management. Th
 **Final Choice: Node.js**<br>
 <u>Justification</u> Makes development and data sharing between frontend and backend easier. Handles many users and real-time interactions smoothly, which fits the need for fast and responsive user experience. Has a strong environment for building APIs and working with PostgreSQL. Since the AI model is built in Python, Node.js can easily integrate with it by calling the FastAPI service when model inference is needed, keeping the system modular and flexible for future updates.
 
-## 5. Hosting 
+### 5. Hosting 
 The system will be hosted on a cloud platform to ensure scalability, reliability and easy access for users across different devices. Since the application is a PWA, hosting must support fast, responsive loading and allow features like offline access and real-time updates. The hosting solution should provide high availability, data security, and the ability to scale as the number of users and system complexity grows.
 
 | AWS | Google Cloud Platform | Microsoft Azure | 
@@ -146,3 +185,9 @@ The system will be hosted on a cloud platform to ensure scalability, reliability
 <u>Justification</u> Offers a wide range of reliable and scalable services that fit the app’s needs. It supports running the Python AI model, Node.js backend, and PostgreSQL database smoothly. Has a global network of data centers, which helps keep the app fast and available to users. It offers tools for security, monitoring and scaling to make managing the system easier as it grows. Although it can be complex, its flexibility and comprehensive features make it ideal for hosting the application.
 
 ---
+<!-- # Deployment Model
+
+---
+# Live Deployed System
+
+--- -->
