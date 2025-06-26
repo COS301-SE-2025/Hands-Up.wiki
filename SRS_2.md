@@ -20,6 +20,8 @@ Hands UP is an innovative application that bridges the communication gap between
 |<u>Forgot Password</u><br>As a learner,<br>I want to reset my password via a link sent to my email<br>So that I can regain access to my account if I have forgotten my password | - A reset link is sent to the email address if it exists<br>- Link redirects to a secure page to set a new password<br>- User receives confirmation of password change | My password is updated and I can now log in with the new credentials. |
 |<u>Manage Profile</u><br>As a learner,<br>I want to update my name, username, email and password<br>So that my account information remains valid and up to date | - All fields are editable<br>- Input is validated before saving<br>- Confirmation message is shown before updating | My changes are saved and I can see the updated details. |
 |<u>Learning Curriculum</u><br>As a learner,<br>I want to have a structured learning plan<br>So that I can learn more effectively |- There is a clear, well-organized curriculum in place<br>- Lessons are mapped to specific goals and topics<br>- Users can view their position in the learning path |I can view a clear, structured curriculum that guides me from basic to advanced topics. |
+|<u>Curriculum Lessons by Category</u><br>As a learner,<br>I want to access lessons grouped by category<br>So that I can focus on specific topics systematically| - Lessons are organized under clearly defined categories<br>- Each lesson covers a specific goal or skill within the category<br>- Users can track their progress within each lesson<br>- Categories are locked until the previous category is completed| I can access and complete lessons one category at a time, unlocking the next only after finishing the previous, to ensure structured and progressive learning.|
+|<u>Quiz at the End of Each Category</u><br>As a learner,<br>I want to take a quiz after completing each category<br>So that I can assess my understanding of what I have learned| - Each category ends with a quiz covering the key concepts<br>- Quiz questions are relevant and vary in format <br>- Users receive immediate feedback and scores<br>- Users can review correct answers and explanations| I can complete a quiz after each category to test my knowledge and identify areas for improvement.|
 |<u>Skill Adaptation</u><br>As a learner,<br>I want the application to adapt to my level of signing experience<br>So that I can learn at a comfortable pace and skip content I already know |- Learners are required to take a placement test to indicate their signing experience<br>- If the learner is a beginner, the placement test is not required and the learner is placed at the start of the curriculum<br>- If the learner has prior knowledge, lessons covering already known content are skipped<br>- After placement, learners must follow the structured curriculum from their assigned level onward without skipping future lessons |I start learning from a level that suits me, without wasting time on things I already know. |
 |<u>Learning Progress</u><br>As a learner,<br>I want to view my achievements, day streak and total XP<br>So that I can track my progress and stay motivated | - Achievements, day streak and total XP are displayed<br>- Data is updated after a task is completed | I am able to view my learning progress. |
 |<u>Feedback</u><br>As a learner,<br>I want to receive feedback on my signing accuracy and improvements I can make<br>So that I can sign more accurately |- Feedback must be valid and specific to the current learning scenario<br>- Feedback must be provided immediately<br>- User must understand what mistake was made and how to correct it<br>- Suggestions must include correct gestures and movements |The system provides accurate and timely feedback when I perform a sign, clearly explaining what was wrong, why it was incorrect and how to fix it. |
@@ -27,7 +29,8 @@ Hands UP is an innovative application that bridges the communication gap between
 |<u>Review Lessons</u><br>As a learner,<br>I want to review lessons that I have completed<br>So that I can revise what I have already learnt |- There is a dedicated and easily accessible review page<br>- Review content is quick, focused and does not affect lesson progress |I can quickly find specific content I want to revise without going through the full lessons again. |
 |<u>Camera Input for Translation</u><br>As a user,<br>I want to input signs using my device's camera<br>So that it can be translated into spoken and written language in real time | - Camera access is granted and working<br>- Signs are detected and captured | I have successfully entered a sign via the camera for translation. |
 |<u>Upload Input</u><br>As a user,<br>I want to upload images and videos from my device<br>So that they can be translated into spoken and written language in real time | - User has uploaded a supported file format | The media I have chosen has been successfully uploaded and is now being processed. 
-|<u>Translate Letters</u><br>As a user,<br>I want to sign individual letters<br>So that they can be translated into spoken and written language in real time | - System recognises the individual signed letters from the input<br>- Signs are translated accurately<br>- Signs are translated in real time<br>- Translated signs are output as text and audio<br>- Letters appear in the correct order if multiple are signed | The letters I have signed are accurately translated and displayed immediately. |
+|<u>Translate Fingerspelling</u><br>As a user,<br>I want to sign individual letters<br>So that they can be translated into spoken and written language in real time | - System recognises the individual signed letters from the input<br>- Signs are translated accurately<br>- Signs are translated in real time<br>- Translated signs are output as text and audio<br>- Letters appear in the correct order if multiple are signed | The letters I have signed are accurately translated and displayed immediately. |
+|<u>Translate Words</u><br>As a user,<br>I want to sign individual words<br>So that they can be translated into spoken and written language in real time| - System recognises each signed word from the input<br>- Words are translated accurately<br>- Words are translated in real time<br>- Translated words are output as text and audio<br>- Output matches the intended meaning | The words I have signed are accurately translated and displayed immediately. |
 |<u>Translate Phrases</u><br>As a user,<br>I want to sign short and commonly used phrases<br>So that they can be translated into spoken and written language in real time | - System recognises the signs from the input<br>- Signs are translated accurately<br>- Signs are translated in real time<br>- Translated signs are output as text and audio<br>- Output matches the intended meaning | The phrases I have signed are accurately translated and displayed immediately. |
 |<u>Translate Sentences</u><br>As a user,<br>I want to sign full sentences<br>So that they can be translated into spoken and written language in real time | - System recognises the signs from the input<br>- Signs are translated accurately<br>- Signs are translated in real time<br>- Translated signs are output as text and audio<br>- Output matches the intended meaning | The sentences I have signed are accurately translated and displayed immediately. |
 
@@ -49,6 +52,11 @@ Hands UP is an innovative application that bridges the communication gap between
 &nbsp;&nbsp;&nbsp;&nbsp;**FR 2.2:** The system must allow users to upload media (images/videos)  
 
 **FR 3:** Application must be able to translate sign language  
+&nbsp;&nbsp;&nbsp;&nbsp;**FR 3.1:** Application must support translation at varying linguistic levels  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**FR 3.1.1:** Application must support translation of fingerspelling  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**FR 3.1.2:** Application must support translation of individual words  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**FR 3.1.3:** Application must support translation of phrases  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**FR 3.1.4:** Application must support translation of full sentences  
 &nbsp;&nbsp;&nbsp;&nbsp;**FR 3.2:** Application must provide text output  
 &nbsp;&nbsp;&nbsp;&nbsp;**FR 3.3:** Application must provide audio output  
 
@@ -57,7 +65,7 @@ Hands UP is an innovative application that bridges the communication gap between
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**FR 4.1.1:** The course overview must clearly indicate completed, in-progress and locked lessons  
 &nbsp;&nbsp;&nbsp;&nbsp;**FR 4.2:** Lessons should be organized progressively, from basic to advanced topics  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**FR 4.2.1:** Each lesson must unlock only after prerequisites are completed  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**FR 4.2.2:** Categories should include key areas such as fingerspelling (letters), vocabulary (phrases) and sentence construction  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**FR 4.2.2:** Categories should include key areas such as fingerspelling (letters), vocabulary (words and phrases) and sentence construction  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**FR 4.2.3:** There must be thematic levels (e.g., greetings, food, directions) for contextual learning  
 &nbsp;&nbsp;&nbsp;&nbsp;**FR 4.3:** Each lesson should include clear objectives, interactive content and practice exercises  
 
@@ -116,16 +124,71 @@ The corresponding *adapters* would include the browser-based camera API adapter,
 >_Note: Quality requirements are ordered from highest to lowest priority._
 
 ### Usability 
+Usability focuses on how intuitive, efficient and supportive the system is for users across all interactions: helping them learn, translate, navigate, and complete tasks with confidence and minimal confusion.  
+
+To ensure the system usability, it will follow these parameters:
+
+1. **System Learning Features**   
+    - Requirement: When a user requires assistance in any page of the application, the system shall provide a clearly visible and accessible help section that can be opened within one click or tap. 
+    - Pass Criteria: At least 95% of users can successfully locate and access the help page with no more than one click or tap within 1 minute during usability testing.
+    - Test Method: End-to-end testing to verify that the Help icon is visible and accessible on all pages and is clickable or tappable. Additionally, the test measures the number of interactions required to open the Help page as well as the time taken to load it.
+
+2. **System Efficiency**  
+    - Requirement: When a user is performing a translation and navigates to any other page (e.g., Home, Learn, Profile or Help) to perform a different task, the system shall preserve the translation state so that when returning to the Translate page, the user can view their translations without data loss.
+    - Pass Criteria: At least 98% of users can resume their translation without data loss after navigating away and returning during usability testing.
+    - Test Method: End-to-end testing to simulate a user performing a translation, navigating to another page (Home, Learn, Profile or Help) and returning to the Translate page. The test verifies that the translation state is preserved without data loss or reset.
+
+3. **Minimising User Errors**
+    - Requirement: When a user attempts to navigate away from an incomplete lesson or submits invalid input, the system shall provide clear, informative warnings or error messages and require explicit user confirmation before proceeding with any action that could cause data loss.
+    - Pass Criteria: At least 95% of users must be able to recognise, correctly respond to and regard the warnings or error messages as clear and helpful during usability testing.
+    - Test Method: Combination of unit testing, end-to-end testing and user surveys. Unit testing to verify that warning and error handling logic triggers under appropriate conditions. End-to-end testing to ensure that the correct warning or error messages are actually displayed in the user interface. User surveys to confirm that the messages are clear, informative and helpful.
+
+4. **Adapting System to User Needs**
+    - Requirement: When a user wants to start their next lesson, the system shall allow them to access it directly from the Home page using no more than one click or tap, while still providing the option to navigate through the Learn page to select lessons manually.
+    - Pass Criteria: At least 99.9% of users must be able to start their next lesson directly from the Home page within one click or tap during usability testing.
+    - Test Method: End-to-end testing to ensure that users can start their next lesson directly from the Home page within one click or tap. The test verifies that the navigation leads to the correct lesson and records the number of interactions to get to this page.
+
+5. **Confidence and Satisfaction**
+    - Requirement: When a user is engaged in a lesson, the system shall provide real-time feedback and update the user’s progress and correctness after the lesson is completed.
+    - Pass Criteria: At least 99.9% of users must receive real-time feedback during lessons and have their progress correctly updated after lesson completion during usability testing.
+    - Test Method: Combination of end-to-end testing and user surveys. End-to-end testing to confirm that real-time feedback is provided during lessons and that user progress is correctly updated after lesson completion. User surveys to assess subjective confidence and satisfaction levels.
 
 ### Performance
+Performance will be based on how well resources are controlled and managed.  
+
+To ensure system performance, it will follow these parameters:
+
+1. **Real-Time Translation Response:** An average translation request must complete within 500ms. 
+2. **System Responsiveness Under Load:** When multiple users are accessing the system simultaneously, the system shall maintain normal response times for all user interactions including page loads, translation and lesson navigation.
+3. **Memory and Resource Management:** When the system processes sign language translations and manages user sessions, it shall not consume more than 512mb of device memory or 50% of available CPU resources.
 
 ### Availability 
+Availability focuses on how well the system detects faults, how well it recovers from faults and how well it prevents faults from taking place.  
+
+To ensure system availability, it will follow these parameters:
+
+1. **Uptime:** The system has at least 99% uptime.
+2. **Monitoring and Alerting:** When a system health indicators deviate from normal parameters, 99% of issues must automatically trigger alerts within 1 minute of issue detection.
+3. **Data Backup and Recovery:** When the system data needs to be recovered due to failure or corruption, the system shall restore user data with zero data loss for changes completed.
 
 ### Security 
+Security focuses on how well the system detects attacks, resists attacks.  
+
+To ensure system security, it will follow these parameters: 
+
+1. **Security Monitoring and Incident Response:** When security threats are detected, the system shall log all security events and trigger appropriate response measures within 5 minutes of detection.
+2. **Data Encryption and Communication Security:** When data is transmitted between the client and server, the system shall use HTTPS with TLS 1.3 encryption for all communications including API calls and file uploads.
 
 ### Maintainability 
+Maintainability focuses on how easily the system can be updated, debugged, and enhanced while maintaining code quality and deployment efficiency.  
 
-## Architectural Design and Pattern
+To ensure system maintainability, it will follow these parameters:
+
+1. **Code Quality and Coverage:** When new code is added to the system, it shall maintain at least 80% test coverage and pass all static code analysis checks.
+2. **Deployment Efficiency:** When deploying system updates the deployment process shall complete within 10 minutes and include automated rollback capabilities in case of failure.
+3. **Bug Resolution:** When bugs are reported, critical issues shall be resolved within 2 days and non critical ones should be resolved within 7 days of confirmation.
+
+<!-- ## Architectural Design and Pattern -->
 
 ## Architectural Constraints
 
