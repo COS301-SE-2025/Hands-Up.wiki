@@ -12,6 +12,8 @@ Here you will find everything you need to understand and use the application.
 - [Software Requirements Specification](SRS_2)
 - [Service Contracts](Service_Contracts_2)
 ### Demo 3
+- [Software Requirements Specification](SRS_3)
+- [Service Contracts](Service_Contracts_3)
 ### Demo 4
 
 ## 🛠 Usage
