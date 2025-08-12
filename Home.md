@@ -17,8 +17,8 @@ Here you will find everything you need to understand and use the application.
 ### Demo 4
 
 ## 🛠 Usage
-- [Installation Guide]()
-- [Basic Usage]()
+- [User Manual]()
+- [Technical Installation Manual]()
 
 ## ❓ Help
 - [FAQ]()

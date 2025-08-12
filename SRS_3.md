@@ -8,39 +8,35 @@ Hands UP is an innovative application that bridges the communication gap between
 
 --- 
 
-# Domain Model 
-<!-- <img src="Images/Domain_Model_2.png" alt="Domain Model" width="800"/> -->
-
----
-
 # User Stories
 >_Note: A **user** refers to anyone using the application, while a **learner** specifically refers to someone who has created an account._
 
 | **User Story** | **Acceptance Criteria** | **Definition of Done** |
 |--------------------------|--------------------------|--------------------------|
-|<u>Registration</u><br>As a user,<br>I want to create an account with my name, username, email and password<br>So that I can access the sign language learning curriculum | - All input fields are required<br>- Email address is validated for correct format<br>- Password must be at least 8 characters and include a special character<br>- Duplicate usernames and emails are not allowed<br>- Terms and Conditions are accepted | My account has been created successfully and I am automatically logged in and redirected to the learning homepage. |
-|<u>Login</u><br>As a learner,<br>I want to login into my account using my email and password<br>So that I can continue with the sign language learning curriculum | - All input fields are required<br>- User is authenticated against stored credentials<br>- Appropriate error message is shown for invalid login attempts | I have successfully logged in and automatically redirected to the learning homepage. |
+|<u>Registration</u><br>As a user,<br>I want to create an account with my name, surname, username, email address and password<br>So that I can access the sign language learning curriculum and additional app features | - All input fields are required<br>- Email address is validated for correct format<br>- Password must be at least 8 characters and include a special character<br>- Duplicate usernames and emails are not allowed<br>- Terms and Conditions are accepted<br>- Appropriate error message is shown for invalid sign up attempts | My account has been created successfully and I am automatically logged in and redirected to the app homepage. |
+|<u>Login</u><br>As a learner,<br>I want to login into my account using my email and password<br>So that I can continue with the sign language learning curriculum or access additional app features| - All input fields are required<br>- User is authenticated against stored credentials<br>- Appropriate error message is shown for invalid login attempts | I have successfully logged in and automatically redirected to the app homepage. |
 |<u>Forgot Password</u><br>As a learner,<br>I want to reset my password via a link sent to my email<br>So that I can regain access to my account if I have forgotten my password | - A reset link is sent to the email address if it exists<br>- Link redirects to a secure page to set a new password<br>- User receives confirmation of password change | My password is updated and I can now log in with the new credentials. |
-|<u>Manage Profile</u><br>As a learner,<br>I want to update my name, username, email and password<br>So that my account information remains valid and up to date | - All fields are editable<br>- Input is validated before saving<br>- Confirmation message is shown before updating | My changes are saved and I can see the updated details. |
-|<u>Learning Curriculum</u><br>As a learner,<br>I want to have a structured learning plan<br>So that I can learn more effectively |- There is a clear, well-organized curriculum in place<br>- Lessons are mapped to specific goals and topics<br>- Users can view their position in the learning path |I can view a clear, structured curriculum that guides me from basic to advanced topics. |
-|<u>Curriculum Lessons by Category</u><br>As a learner,<br>I want to access lessons grouped by category<br>So that I can focus on specific topics systematically| - Lessons are organized under clearly defined categories<br>- Each lesson covers a specific goal or skill within the category<br>- Users can track their progress within each lesson<br>- Categories are locked until the previous category is completed| I can access and complete lessons one category at a time, unlocking the next only after finishing the previous, to ensure structured and progressive learning.|
-|<u>Quiz at the End of Each Category</u><br>As a learner,<br>I want to take a quiz after completing each category<br>So that I can assess my understanding of what I have learned| - Each category ends with a quiz covering the key concepts<br>- Quiz questions are relevant and vary in format <br>- Users receive immediate feedback and scores<br>- Users can review correct answers and explanations| I can complete a quiz after each category to test my knowledge and identify areas for improvement.|
+|<u>Help</u><br>As a learner,<br>I want to access a help section with guides, FAQs, and contact support options<br>So that I can quickly resolve any issues or questions I have while using the app |  |  |
+|<u>Manage Profile Details</u><br>As a learner,<br>I want to update my name, surname, username, email and password<br>So that my account information remains valid and up to date | - All fields are editable<br>- Input is validated before saving<br>- Confirmation message is shown after successful updating | My changes are saved and I can see the updated details. |
+|<u>Profile Picture</u><br>As a learner,<br>I want to upload or change my profile picture<br>So that I can personalise my account and make it visually identifiable |  |  |
+|<u>Terms & Conditions</u><br>As a learner,<br>I want to view the full terms and conditions of the platform, including how my data is collected, used and protected<br>So that I understand my rights, responsibilities and the rules for using the app |  |  |
+|<u>Logout</u><br>As a learner,<br>I want to securely log out of my account<br>So that I can end my learning session and prevent unauthorised access to my account |  |  |
+|<u>Delete Account</u><br>As a learner,<br>I want to permanently delete my account<br>So that my personal details and learning progress is removed from the system |  |  |
+|<u>Learning Curriculum</u><br>As a learner,<br>I want to have a structured learning plan<br>So that I can learn more effectively |- There is a clear, well-organised curriculum in place<br>- Lessons are mapped to specific topics<br>- Users can view their position in the learning path |I can view a clear, structured curriculum that guides me from basic to advanced topics. |
+|<u>Curriculum Lessons by Category</u><br>As a learner,<br>I want to access lessons grouped by category<br>So that I can focus on specific topics systematically| - Lessons are organised under clearly defined categories<br>- Each lesson covers a specific goal or skill within the category<br>- Users can track their progress within each lesson<br>- Categories are locked until the previous category is completed| I can access and complete lessons one category at a time, unlocking the next only after finishing the previous, to ensure structured and progressive learning.|
+|<u>Learn Animations</u><br>As a learner,<br>I want to view realistic, interactive sign language animations for each lesson<br>So that I can explore them from different perspectives and better understand how to perform each sign |  |  |
+|<u>Quiz at the End of Each Category</u><br>As a learner,<br>I want to take a quiz after completing each category<br>So that I can assess my understanding of what I have learned| - Each category ends with a quiz covering the key concepts<br>- Quiz questions are relevant and vary in format <br>- Users receive immediate feedback and scores | I can complete a quiz after each category to test my knowledge and identify areas for improvement.|
 |<u>Skill Adaptation</u><br>As a learner,<br>I want the application to adapt to my level of signing experience<br>So that I can learn at a comfortable pace and skip content I already know |- Learners are required to take a placement test to indicate their signing experience<br>- If the learner is a beginner, the placement test is not required and the learner is placed at the start of the curriculum<br>- If the learner has prior knowledge, lessons covering already known content are skipped<br>- After placement, learners must follow the structured curriculum from their assigned level onward without skipping future lessons |I start learning from a level that suits me, without wasting time on things I already know. |
-|<u>Learning Progress</u><br>As a learner,<br>I want to view my achievements, day streak and total XP<br>So that I can track my progress and stay motivated | - Achievements, day streak and total XP are displayed<br>- Data is updated after a task is completed | I am able to view my learning progress. |
+|<u>Learning Progress</u><br>As a learner,<br>I want to view my achievements, day streak and progress<br>So that I can track my learning and stay motivated |- Signs learned, lessons completed, day streak, achievements and overall progress are displayed<br>- Data is updated after a task is completed | I am able to view my learning progress. |
 |<u>Feedback</u><br>As a learner,<br>I want to receive feedback on my signing accuracy and improvements I can make<br>So that I can sign more accurately |- Feedback must be valid and specific to the current learning scenario<br>- Feedback must be provided immediately<br>- User must understand what mistake was made and how to correct it<br>- Suggestions must include correct gestures and movements |The system provides accurate and timely feedback when I perform a sign, clearly explaining what was wrong, why it was incorrect and how to fix it. |
 |<u>Reminders</u><br>As a learner,<br>I want to receive reminders to continue learning<br> So that I can maintain my streak and stay motivated |- Learner receives daily or scheduled reminders via notifications<br>- Notifications can be turned off |I receive friendly reminders to continue learning and maintain my daily streak. |
-|<u>Review Lessons</u><br>As a learner,<br>I want to review lessons that I have completed<br>So that I can revise what I have already learnt |- There is a dedicated and easily accessible review page<br>- Review content is quick, focused and does not affect lesson progress |I can quickly find specific content I want to revise without going through the full lessons again. |
 |<u>Camera Input for Translation</u><br>As a user,<br>I want to input signs using my device's camera<br>So that it can be translated into spoken and written language in real time | - Camera access is granted and working<br>- Signs are detected and captured | I have successfully entered a sign via the camera for translation. |
 |<u>Upload Input</u><br>As a user,<br>I want to upload images and videos from my device<br>So that they can be translated into spoken and written language in real time | - User has uploaded a supported file format | The media I have chosen has been successfully uploaded and is now being processed. 
 |<u>Translate Fingerspelling</u><br>As a user,<br>I want to sign individual letters<br>So that they can be translated into spoken and written language in real time | - System recognises the individual signed letters from the input<br>- Signs are translated accurately<br>- Signs are translated in real time<br>- Translated signs are output as text and audio<br>- Letters appear in the correct order if multiple are signed | The letters I have signed are accurately translated and displayed immediately. |
 |<u>Translate Words</u><br>As a user,<br>I want to sign individual words<br>So that they can be translated into spoken and written language in real time| - System recognises each signed word from the input<br>- Words are translated accurately<br>- Words are translated in real time<br>- Translated words are output as text and audio<br>- Output matches the intended meaning | The words I have signed are accurately translated and displayed immediately. |
-|<u>Translate Phrases</u><br>As a user,<br>I want to sign short and commonly used phrases<br>So that they can be translated into spoken and written language in real time | - System recognises the signs from the input<br>- Signs are translated accurately<br>- Signs are translated in real time<br>- Translated signs are output as text and audio<br>- Output matches the intended meaning | The phrases I have signed are accurately translated and displayed immediately. |
-|<u>Translate Sentences</u><br>As a user,<br>I want to sign full sentences<br>So that they can be translated into spoken and written language in real time | - System recognises the signs from the input<br>- Signs are translated accurately<br>- Signs are translated in real time<br>- Translated signs are output as text and audio<br>- Output matches the intended meaning | The sentences I have signed are accurately translated and displayed immediately. |
-
----
-
-# Use Case Diagram 
-<!-- <img src="Images/Use_Case_2.png" alt="Use Case Diagram" width="600"/> -->
+|<u>Translate Phrases & Sentences</u><br>As a user,<br>I want to sign phrases or full sentences<br>So that they can be translated into spoken and written language in real time | - System recognises the signs from the input<br>- Signs are translated accurately<br>- Signs are translated in real time<br>- Translated signs are output as text and audio<br>- Output matches the intended meaning | The phrases and sentences I have signed are accurately translated and displayed immediately. |
+|<u>View Recently Translated</u><br>As a learner,<br>I want to view a history of my recently translated signs<br>So that I can recall and confirm what I have translated |  |  |
+|<u>Game</u><br>As a learner,<br>I want to play interactive sign language games<br>So that I can learn and practise signs in a fun and engaging way |  |  |
 
 ---
 
@@ -66,7 +62,7 @@ Hands UP is an innovative application that bridges the communication gap between
 **FR 4:** Application must provide a structured curriculum  
 &nbsp;&nbsp;&nbsp;&nbsp;**FR 4.1:** There should be an overview of the entire course  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**FR 4.1.1:** The course overview must clearly indicate completed, in-progress and locked lessons  
-&nbsp;&nbsp;&nbsp;&nbsp;**FR 4.2:** Lessons should be organized progressively, from basic to advanced topics  
+&nbsp;&nbsp;&nbsp;&nbsp;**FR 4.2:** Lessons should be organised progressively, from basic to advanced topics  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**FR 4.2.1:** Each lesson must unlock only after prerequisites are completed  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**FR 4.2.2:** Categories should include key areas such as fingerspelling (letters), vocabulary (words and phrases) and sentence construction  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**FR 4.2.3:** There must be thematic levels (e.g., greetings, food, directions) for contextual learning  
@@ -86,7 +82,7 @@ Hands UP is an innovative application that bridges the communication gap between
 &nbsp;&nbsp;&nbsp;&nbsp;**FR 7.2:** Progress should be presented in a simple, graphical manner  
 
 **FR 8:** Application must provide a separate review section for previously learned content  
-&nbsp;&nbsp;&nbsp;&nbsp;**FR 8.1:** Review lessons must be organized by category for quick reference  
+&nbsp;&nbsp;&nbsp;&nbsp;**FR 8.1:** Review lessons must be organised by category for quick reference  
 &nbsp;&nbsp;&nbsp;&nbsp;**FR 8.2:** Review lessons must be concise and focused on reinforcement, not full re-teaching  
 &nbsp;&nbsp;&nbsp;&nbsp;**FR 8.3:** Review lessons must not affect learner progress
 
@@ -101,32 +97,10 @@ Hands UP is an innovative application that bridges the communication gap between
 
 ---
 
-# Architectural Requirements 
-
-## Architectural Design Strategy 
-
-**Design Strategy: Decomposition**<br>
-<u>Justification:</u> Our system focuses on three core functionalities: real-time sign language translation, interactive learning with feedback and progress tracking. The decomposition design strategy allows us to break down these core functionalities into smaller, manageable and well-defined components. This approach enhances clarity, simplifies implementation and makes the overall system easier to test and maintain over time.
-
-## Architectural Style
->_Note: At this stage of the project, our top two architectural style choices are Layered Architecture and Hexagonal Architecture. A final decision between the two will be made as development progresses._
-
-**Layered Architecture**<br>
-This architecture structures the system into separate layers that are each responsible for a specific concern. 
-Within the Hands UP system, the *Presentation Layer* would handle the user interface, including displaying translation results and managing the sign language learning curriculum. 
-The *Application Layer* would process the core logic such as handling user inputs, communicating with the AI model for real-time sign translation, and managing the lesson flow for the learning curriculum. 
-The *Data Access Layer* would be responsible for storing and retrieving data, including user details and learning progress records. 
-
-**Hexagonal Architecture**<br>
-This architecture allows loosely-coupled, interchangeable components to interact with the system through ports and adapters. 
-Within the Hands UP system, the *core application* would include the main logic for both the sign language translation and the learning curriculum. 
-The *primary ports* would provide interfaces for handling camera input, accessing the remote AI model, managing user progress, handling session management and interacting with the user interface. 
-The corresponding *adapters* would include the browser-based camera API adapter, the AI model adapter, the UI adapter, the database adapter , and the session storage adapter (for managing cookies).
-
-## Architectural Quality Requirements
+# Quality Requirements
 >_Note: Quality requirements are ordered from highest to lowest priority._
 
-### Usability 
+## Usability 
 Usability focuses on how intuitive, efficient and supportive the system is for users across all interactions: helping them learn, translate, navigate, and complete tasks with confidence and minimal confusion.  
 
 To ensure the system usability, it will follow these parameters:
@@ -156,7 +130,7 @@ To ensure the system usability, it will follow these parameters:
     - Pass Criteria: At least 99.9% of users must receive real-time feedback during lessons and have their progress correctly updated after lesson completion during usability testing.
     - Test Method: Combination of end-to-end testing and user surveys. End-to-end testing to confirm that real-time feedback is provided during lessons and that user progress is correctly updated after lesson completion. User surveys to assess subjective confidence and satisfaction levels.
 
-### Performance
+## Performance
 Performance will be based on how well resources are controlled and managed.  
 
 To ensure system performance, it will follow these parameters:
@@ -165,7 +139,7 @@ To ensure system performance, it will follow these parameters:
 2. **System Responsiveness Under Load:** When multiple users are accessing the system simultaneously, the system shall maintain normal response times for all user interactions including page loads, translation and lesson navigation.
 3. **Memory and Resource Management:** When the system processes sign language translations and manages user sessions, it shall not consume more than 512mb of device memory or 50% of available CPU resources.
 
-### Availability 
+## Availability 
 Availability focuses on how well the system detects faults, how well it recovers from faults and how well it prevents faults from taking place.  
 
 To ensure system availability, it will follow these parameters:
@@ -174,7 +148,7 @@ To ensure system availability, it will follow these parameters:
 2. **Monitoring and Alerting:** When a system health indicators deviate from normal parameters, 99% of issues must automatically trigger alerts within 1 minute of issue detection.
 3. **Data Backup and Recovery:** When the system data needs to be recovered due to failure or corruption, the system shall restore user data with zero data loss for changes completed.
 
-### Security 
+## Security 
 Security focuses on how well the system detects attacks, resists attacks.  
 
 To ensure system security, it will follow these parameters: 
@@ -182,7 +156,7 @@ To ensure system security, it will follow these parameters:
 1. **Security Monitoring and Incident Response:** When security threats are detected, the system shall log all security events and trigger appropriate response measures within 5 minutes of detection.
 2. **Data Encryption and Communication Security:** When data is transmitted between the client and server, the system shall use HTTPS with TLS 1.3 encryption for all communications including API calls and file uploads.
 
-### Maintainability 
+## Maintainability 
 Maintainability focuses on how easily the system can be updated, debugged, and enhanced while maintaining code quality and deployment efficiency.  
 
 To ensure system maintainability, it will follow these parameters:
@@ -190,6 +164,40 @@ To ensure system maintainability, it will follow these parameters:
 1. **Code Quality and Coverage:** When new code is added to the system, it shall maintain at least 80% test coverage and pass all static code analysis checks.
 2. **Deployment Efficiency:** When deploying system updates the deployment process shall complete within 10 minutes and include automated rollback capabilities in case of failure.
 3. **Bug Resolution:** When bugs are reported, critical issues shall be resolved within 2 days and non critical ones should be resolved within 7 days of confirmation.
+
+---
+
+# Use Case Diagram 
+<!-- <img src="Images/Use_Case_2.png" alt="Use Case Diagram" width="600"/> -->
+
+---
+
+# Domain Model 
+<!-- <img src="Images/Domain_Model_2.png" alt="Domain Model" width="800"/> -->
+
+---
+
+# Architectural Requirements 
+
+## Architectural Design Strategy 
+
+**Design Strategy: Decomposition**<br>
+<u>Justification:</u> Our system focuses on three core functionalities: real-time sign language translation, interactive learning with feedback and progress tracking. The decomposition design strategy allows us to break down these core functionalities into smaller, manageable and well-defined components. This approach enhances clarity, simplifies implementation and makes the overall system easier to test and maintain over time.
+
+## Architectural Style
+>_Note: At this stage of the project, our top two architectural style choices are Layered Architecture and Hexagonal Architecture. A final decision between the two will be made as development progresses._
+
+**Layered Architecture**<br>
+This architecture structures the system into separate layers that are each responsible for a specific concern. 
+Within the Hands UP system, the *Presentation Layer* would handle the user interface, including displaying translation results and managing the sign language learning curriculum. 
+The *Application Layer* would process the core logic such as handling user inputs, communicating with the AI model for real-time sign translation, and managing the lesson flow for the learning curriculum. 
+The *Data Access Layer* would be responsible for storing and retrieving data, including user details and learning progress records. 
+
+**Hexagonal Architecture**<br>
+This architecture allows loosely-coupled, interchangeable components to interact with the system through ports and adapters. 
+Within the Hands UP system, the *core application* would include the main logic for both the sign language translation and the learning curriculum. 
+The *primary ports* would provide interfaces for handling camera input, accessing the remote AI model, managing user progress, handling session management and interacting with the user interface. 
+The corresponding *adapters* would include the browser-based camera API adapter, the AI model adapter, the UI adapter, the database adapter , and the session storage adapter (for managing cookies).
 
 <!-- ## Architectural Design and Pattern -->
 
@@ -214,6 +222,11 @@ To ensure system maintainability, it will follow these parameters:
 4. **Performance:** Must support concurrent usage by multiple users without performance degradation.
 
 ---
+
+# Design Patterns
+
+---
+
 # Technology Choices
 
 ### 1. Database
@@ -241,7 +254,7 @@ The frontend will be a Progressive Web App (PWA) that allows users to translate 
 
 | Plain HTML & CSS | React | Vue.js |
 |------------------|-------|--------|
-| <u>Pros:</u> full control over the app’s behaviour, lightweight and fast to load. <br><u>Cons:</u> Slower development, harder to maintain and scale. | <u>Pros:</u> Good for consistency across devices, provides UI components, supports PWAs, works well with real-time features like camera access. <br><u>Cons:</u> Code can get a bit long and complicated if not organized well. | <u>Pros:</u> Easy and fast setup, tools for managing app data, built-in PWA plugin. <br><u>Cons:</u> Does not have as many UI libraries as React, might not be to handle complex features or multiple users. |
+| <u>Pros:</u> full control over the app’s behaviour, lightweight and fast to load. <br><u>Cons:</u> Slower development, harder to maintain and scale. | <u>Pros:</u> Good for consistency across devices, provides UI components, supports PWAs, works well with real-time features like camera access. <br><u>Cons:</u> Code can get a bit long and complicated if not organised well. | <u>Pros:</u> Easy and fast setup, tools for managing app data, built-in PWA plugin. <br><u>Cons:</u> Does not have as many UI libraries as React, might not be to handle complex features or multiple users. |
 
 **Final Choice: React**<br>
 <u>Justification:</u> Makes building a responsive and easy-to-use app across different devices straightforward. It has lots of ready-made UI components, which helps speed up development. Support for PWAs means the app can work offline and be installed easily. Additionally, it handles real-time features like camera access well, which is important for translating sign language live.
@@ -267,9 +280,6 @@ The system will be hosted on a cloud platform to ensure scalability, reliability
 <u>Justification</u> Offers a wide range of reliable and scalable services that fit the app’s needs. It supports running the Python AI model, Node.js backend, and PostgreSQL database smoothly. Has a global network of data centers, which helps keep the app fast and available to users. It offers tools for security, monitoring and scaling to make managing the system easier as it grows. Although it can be complex, its flexibility and comprehensive features make it ideal for hosting the application.
 
 ---
-<!-- # Deployment Model
+# Deployment Model
 
 ---
-# Live Deployed System
-
---- -->
