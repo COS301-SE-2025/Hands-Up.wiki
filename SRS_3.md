@@ -169,12 +169,12 @@ To ensure system maintainability, it will follow these parameters:
 ---
 
 # Use Case Diagram 
-<!-- <img src="Images/Use_Case_2.png" alt="Use Case Diagram" width="600"/> -->
+<img src="Images/Use_Case_3.png" alt="Use Case Diagram" width="600"/>
 
 ---
 
 # Domain Model 
-<!-- <img src="Images/Domain_Model_2.png" alt="Domain Model" width="800"/> -->
+<img src="Images/Domain_Model_3.png" alt="Domain Model" width="800"/>
 
 ---
 
@@ -225,6 +225,8 @@ The corresponding *adapters* would include the browser-based camera API adapter,
 ---
 
 # Design Patterns
+
+State - mode, game, ai model(?)
 
 ---
 
