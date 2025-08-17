@@ -2,8 +2,6 @@
 <!-- ctrl+shift+p then search: markdown pdf: export (pdf) -->
 
 # Introduction
-Imagine you are in a busy shopping centre and someone tries to get your attention — not with words, but through a series of hand gestures. You watch, trying to decipher the movements, but remain unsure. Gradually, you recognize it as sign language and find yourself wishing you understood, even just a little. You wish there were a way to translate their gestures. As TMKDT, we aim to turn those wishes into reality with Hands UP. A powerful application to help you — one sign at a time!
-
 Hands UP is an innovative application that bridges the communication gap between signers and non-signers. Using advanced AI technology, the application detects and translates sign language in real-time through the device's camera, converting signs into both text and spoken language without significant delays. Beyond translation, it also serves as an interactive learning platform with structured lessons and immediate feedback on signing accuracy.
 
 --- 
@@ -35,7 +33,7 @@ Hands UP is an innovative application that bridges the communication gap between
 |<u>Translate Fingerspelling</u><br>As a user,<br>I want to sign individual letters<br>So that they can be translated into spoken and written language in real time | - System recognises the individual signed letters from the input<br>- Signs are translated accurately<br>- Signs are translated in real time<br>- Translated signs are output as text and audio<br>- Letters appear in the correct order if multiple are signed | The letters I have signed are accurately translated and displayed immediately. |
 |<u>Translate Words</u><br>As a user,<br>I want to sign individual words<br>So that they can be translated into spoken and written language in real time| - System recognises each signed word from the input<br>- Words are translated accurately<br>- Words are translated in real time<br>- Translated words are output as text and audio<br>- Output matches the intended meaning | The words I have signed are accurately translated and displayed immediately. |
 |<u>Translate Phrases & Sentences</u><br>As a user,<br>I want to sign phrases or full sentences<br>So that they can be translated into spoken and written language in real time | - System recognises the signs from the input<br>- Signs are translated accurately<br>- Signs are translated in real time<br>- Translated signs are output as text and audio<br>- Output matches the intended meaning | The phrases and sentences I have signed are accurately translated and displayed immediately. |
-|<u>View Recently Translated</u><br>As a learner,<br>I want to view a history of my recently translated signs<br>So that I can recall and confirm what I have translated | - History is accessible from the translation section<br>- Recent translations are listed in chronological order<br>- Old entries are removed automatically after a set limit or time period<br> | I can view my most recent translations in an easily accessible list. |
+|<u>View Recently Captured Inputs</u><br>As a learner,<br>I want to view a history of my recently captured sign inputs<br>So that I can see what I have inputted into the system for translation | - History is accessible from the translator page<br>- Recent input are listed in chronological order<br>- Old entries are removed automatically after a set limit<br> | I can view a chronological list of my recent captured inputs in an easily accessible section, showing what was inputted for translation, without storing the translated results. |
 |<u>Game</u><br>As a learner,<br>I want to play interactive sign language games<br>So that I can learn and practise signs in a fun and engaging way | - Game is interactive and related to learning and practising sign language<br>- Game content matches current or previous learning material<br>- User can start, pause and replay the game<br>- Game provides scoring to track performance<br> | I can play a sign language game that is engaging, functional and relevant to my sign language learning progress. |
 | <u>Cross Device Support (PWA)</u><br>As a user,<br>I want to access the sign language learning app on any device (desktop, tablet, mobile) with a consistent experience<br>So that I can learn anytime and anywhere without issues | - The app is installable as a Progressive Web App on supported devices and browsers<br>- The app layout and functionality adapt responsively to various screen sizes and orientations<br>- Loading times and performance are acceptable across devices<br> | I can install and use the app on desktop, tablet and mobile devices with consistent UI and full functionality without crashes or display issues. |
 
@@ -43,9 +41,19 @@ Hands UP is an innovative application that bridges the communication gap between
 
 # Functional Requirements
 **FR 1:** Application must allow user profile creation and customization  
-&nbsp;&nbsp;&nbsp;&nbsp;**FR 1.1:** Users must be able to create and manage a personal account  
-&nbsp;&nbsp;&nbsp;&nbsp;**FR 1.2:** Users must be able to log into their personal account  
-&nbsp;&nbsp;&nbsp;&nbsp;**FR 1.3:** Users must be able to set learning goals and preferences  
+&nbsp;&nbsp;&nbsp;&nbsp;**FR 1.1:** The system must support user sign up with secure and validated account creation  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**FR 1.1.1:** Users must be able to create a personal account with required fields (name, surname, username, email, password) and accept Terms & Conditions  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**FR 1.1.2:** Users must be able to view the full, up-to-date Terms & Conditions at sign up  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**FR 1.1.3:** Duplicate usernames and emails must be prevented during sign up  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**FR 1.1.4:** Passwords must meet security requirements (minimum 8 characters, at least one special character)  
+&nbsp;&nbsp;&nbsp;&nbsp;**FR 1.2:** The system must support user login, password recovery, and secure session handling  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**FR 1.2.1:** Users must be able to log in using valid credentials (email and password)  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**FR 1.2.2:** Users must be able to reset forgotten passwords via a secure email link  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**FR 1.2.3:** Users must be able to securely log out, clearing session data and returning to the login screen  
+&nbsp;&nbsp;&nbsp;&nbsp;**FR 1.3:** The system must allow users to manage and update their profile  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**FR 1.3.1:** Users must be able to update profile details (name, surname, username, email, password)  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**FR 1.3.1:** Users must be able to upload, change, or remove their profile picture in supported formats (JPG, PNG)  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**FR 1.3.1:** Users must be able to permanently delete their account after confirmation, removing all personal data and learning progress  
 
 **FR 2:** Application must allow users to input visual data  
 &nbsp;&nbsp;&nbsp;&nbsp;**FR 2.1:** The system must allow users to provide visual input via device cameras  
@@ -179,48 +187,6 @@ To ensure system maintainability, it will follow these parameters:
 ---
 
 # Architectural Requirements 
-
-## Architectural Design Strategy 
-
-**Design Strategy: Decomposition**<br>
-<u>Justification:</u> Our system focuses on three core functionalities: real-time sign language translation, interactive learning with feedback and progress tracking. The decomposition design strategy allows us to break down these core functionalities into smaller, manageable and well-defined components. This approach enhances clarity, simplifies implementation and makes the overall system easier to test and maintain over time.
-
-## Architectural Style
->_Note: At this stage of the project, our top two architectural style choices are Layered Architecture and Hexagonal Architecture. A final decision between the two will be made as development progresses._
-
-**Layered Architecture**<br>
-This architecture structures the system into separate layers that are each responsible for a specific concern. 
-Within the Hands UP system, the *Presentation Layer* would handle the user interface, including displaying translation results and managing the sign language learning curriculum. 
-The *Application Layer* would process the core logic such as handling user inputs, communicating with the AI model for real-time sign translation, and managing the lesson flow for the learning curriculum. 
-The *Data Access Layer* would be responsible for storing and retrieving data, including user details and learning progress records. 
-
-**Hexagonal Architecture**<br>
-This architecture allows loosely-coupled, interchangeable components to interact with the system through ports and adapters. 
-Within the Hands UP system, the *core application* would include the main logic for both the sign language translation and the learning curriculum. 
-The *primary ports* would provide interfaces for handling camera input, accessing the remote AI model, managing user progress, handling session management and interacting with the user interface. 
-The corresponding *adapters* would include the browser-based camera API adapter, the AI model adapter, the UI adapter, the database adapter , and the session storage adapter (for managing cookies).
-
-<!-- ## Architectural Design and Pattern -->
-
-## Architectural Constraints
-
-### Client Requirement Constraints
-1. **Progressive Web App (PWA):** Must support offline functionality and provide an app-like user experience.
-2. **Real-Time Translation:** Response time must not exceed 200ms.
-3. **Cross-Device Compatibility:** Accessible via all modern browsers on desktop and mobile devices.
-4. **Zero Setup:** No additional installation or configuration required; the app must be usable immediately upon access.
-
-### Deployment Constraints
-1. **Budget Restriction:** Must use free-tier or open-source solutions.
-2. **Cloud-First Approach:** All services must be remotely hosted.
-3. **High Availability:** App must maintain at least 99% uptime.
-4. **Web-Only Platform:** No native mobile apps; browser-based only.
-
-### Technical Constraints
-1. **Camera Access:** Exclusively through browser based APIs.
-2. **AI/ML Model:** Must be hosted remotely.
-3. **Security Compliance:** Must adhere to industry-standard security and privacy regulations.
-4. **Performance:** Must support concurrent usage by multiple users without performance degradation.
 
 ---
 
