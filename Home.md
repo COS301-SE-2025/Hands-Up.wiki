@@ -26,4 +26,4 @@ Here you will find everything you need to understand and use the application.
 - [FAQ]()
 
 ## 🤝 Contributors
-- [References]()
+- [References](References)
