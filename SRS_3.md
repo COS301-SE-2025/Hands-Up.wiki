@@ -56,34 +56,39 @@ Hands UP is an innovative application that bridges the communication gap between
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**FR 1.3.1:** Users must be able to permanently delete their account after confirmation, removing all personal data and learning progress  
 
 **FR 2:** Application must allow users to input visual data  
-&nbsp;&nbsp;&nbsp;&nbsp;**FR 2.1:** The system must allow users to provide visual input via device cameras  
-&nbsp;&nbsp;&nbsp;&nbsp;**FR 2.2:** The system must allow users to upload media (images/videos)  
+&nbsp;&nbsp;&nbsp;&nbsp;**FR 2.1:** The system must allow users to provide real-time visual input via device camera with granted permission for translation  
+&nbsp;&nbsp;&nbsp;&nbsp;**FR 2.2:** The system must allow users to upload supported media files for translation  
 
 **FR 3:** Application must be able to translate sign language  
-&nbsp;&nbsp;&nbsp;&nbsp;**FR 3.1:** Application must support translation at varying linguistic levels  
+&nbsp;&nbsp;&nbsp;&nbsp;**FR 3.1:** Application must support translation at varying linguistic levels, and users must be able to switch between these levels as needed  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**FR 3.1.1:** Application must support translation of fingerspelling  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**FR 3.1.2:** Application must support translation of individual words  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**FR 3.1.3:** Application must support translation of phrases  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**FR 3.1.4:** Application must support translation of full sentences  
-&nbsp;&nbsp;&nbsp;&nbsp;**FR 3.2:** Application must provide text output  
-&nbsp;&nbsp;&nbsp;&nbsp;**FR 3.3:** Application must provide audio output  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**FR 3.1.2:** Application must support translation of numbers  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**FR 3.1.3:** Application must support translation of individual words  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**FR 3.1.4:** Application must support translation of sentences  
+&nbsp;&nbsp;&nbsp;&nbsp;**FR 3.2:** Translations must be accurate, real-time and output as both text and audio  
+&nbsp;&nbsp;&nbsp;&nbsp;**FR 3.3:** Translations must display in the correct letter/word order and convey the same meaning as the input sign(s)  
 
 **FR 4:** Application must provide a structured curriculum  
-&nbsp;&nbsp;&nbsp;&nbsp;**FR 4.1:** There should be an overview of the entire course  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**FR 4.1.1:** The course overview must clearly indicate completed, in-progress and locked lessons  
-&nbsp;&nbsp;&nbsp;&nbsp;**FR 4.2:** Lessons should be organised progressively, from basic to advanced topics  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**FR 4.2.1:** Each lesson must unlock only after prerequisites are completed  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**FR 4.2.2:** Categories should include key areas such as fingerspelling (letters), vocabulary (words and phrases) and sentence construction  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**FR 4.2.3:** There must be thematic levels (e.g., greetings, food, directions) for contextual learning  
-&nbsp;&nbsp;&nbsp;&nbsp;**FR 4.3:** Each lesson should include clear objectives, interactive content and practice exercises  
+&nbsp;&nbsp;&nbsp;&nbsp;**FR 4.1:** There should be an clear overview of the categories in the curriculum  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**FR 4.1.1:** The course overview must clearly indicate completed, in-progress and locked categories  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**FR 4.1.2:** There must be thematic categories (e.g., greetings, food, directions) for contextual learning   
+&nbsp;&nbsp;&nbsp;&nbsp;**FR 4.2:** Categories should be organised progressively, from basic to advanced topics  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**FR 4.2.1:** Each category must unlock only after prerequisites are completed  
+&nbsp;&nbsp;&nbsp;&nbsp;**FR 4.3:** Categories should include key areas such as fingerspelling (letters), vocabulary (words and phrases) and sentence construction  
+&nbsp;&nbsp;&nbsp;&nbsp;**FR 4.4:** Each lesson in a category must include clear objectives and interactive content  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**FR 4.4.1:** Each lesson must provide realistic, interactive animations that can be rotated and zoomed  
+&nbsp;&nbsp;&nbsp;&nbsp;**FR 4.5:** Provide a quiz at the end of each category with varied question formats and immediate feedback and scoring  
 
 **FR 5:** Application should accommodate learners of all signing experience  
-&nbsp;&nbsp;&nbsp;&nbsp;**FR 5.1:** Beginner learners should be introduced to signing at a steady pace  
-&nbsp;&nbsp;&nbsp;&nbsp;**FR 5.2:** Advanced learners should be able to skip beginner lessons  
+&nbsp;&nbsp;&nbsp;&nbsp;**FR 5.1:** Include a placement test to assess signing experience level  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**FR 5.1.1:** Beginner learners should be introduced to signing at a steady pace  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**FR 5.1.2:** Advanced learners should be able to skip beginner lessons  
+&nbsp;&nbsp;&nbsp;&nbsp;**FR 5.2:** Ensure learners follow the curriculum sequentially from assigned level without skipping future lessons  
 
-**FR 6:** Application must support real-time feedback and correction  
-&nbsp;&nbsp;&nbsp;&nbsp;**FR 6.1:** Users must receive immediate feedback on incorrect signs  
-&nbsp;&nbsp;&nbsp;&nbsp;**FR 6.2:** Application must suggest correct hand gestures or movements  
+<!-- STOPPED HERE -->
+**FR 6:** Application must support real-time feedback and support  
+&nbsp;&nbsp;&nbsp;&nbsp;**FR 6.1:** Users must receive immediate feedback on incorrect signs   
+&nbsp;&nbsp;&nbsp;&nbsp;**FR 6.2:** Application must provide general tips and guidance on how to improve overall signing skills 
 
 **FR 7:** Users should see their learning progress  
 &nbsp;&nbsp;&nbsp;&nbsp;**FR 7.1:** Application should provide comprehensive progress analysis  
