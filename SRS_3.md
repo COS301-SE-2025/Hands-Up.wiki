@@ -68,46 +68,58 @@ Hands UP is an innovative application that bridges the communication gap between
 &nbsp;&nbsp;&nbsp;&nbsp;**FR 3.2:** Translations must be accurate, real-time and output as both text and audio  
 &nbsp;&nbsp;&nbsp;&nbsp;**FR 3.3:** Translations must display in the correct letter/word order and convey the same meaning as the input sign(s)  
 
-**FR 4:** Application must provide a structured curriculum  
-&nbsp;&nbsp;&nbsp;&nbsp;**FR 4.1:** There should be an clear overview of the categories in the curriculum  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**FR 4.1.1:** The course overview must clearly indicate completed, in-progress and locked categories  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**FR 4.1.2:** There must be thematic categories (e.g., greetings, food, directions) for contextual learning   
-&nbsp;&nbsp;&nbsp;&nbsp;**FR 4.2:** Categories should be organised progressively, from basic to advanced topics  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**FR 4.2.1:** Each category must unlock only after prerequisites are completed  
-&nbsp;&nbsp;&nbsp;&nbsp;**FR 4.3:** Categories should include key areas such as fingerspelling (letters), vocabulary (words and phrases) and sentence construction  
-&nbsp;&nbsp;&nbsp;&nbsp;**FR 4.4:** Each lesson in a category must include clear objectives and interactive content  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**FR 4.4.1:** Each lesson must provide realistic, interactive animations that can be rotated and zoomed  
-&nbsp;&nbsp;&nbsp;&nbsp;**FR 4.5:** Provide a quiz at the end of each category with varied question formats and immediate feedback and scoring  
+**FR 4:** Application must provide a history of recently captured sign inputs  
+&nbsp;&nbsp;&nbsp;&nbsp;**FR 4.1:** Recent captured inputs are displayed in chronological order and visible on the translation page  
+&nbsp;&nbsp;&nbsp;&nbsp;**FR 4.2:** The corresponding translated results are not stored  
+&nbsp;&nbsp;&nbsp;&nbsp;**FR 4.3:** Old entries are automatically removed after a set limit 
 
-**FR 5:** Application should accommodate learners of all signing experience  
-&nbsp;&nbsp;&nbsp;&nbsp;**FR 5.1:** Include a placement test to assess signing experience level  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**FR 5.1.1:** Beginner learners should be introduced to signing at a steady pace  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**FR 5.1.2:** Advanced learners should be able to skip beginner lessons  
-&nbsp;&nbsp;&nbsp;&nbsp;**FR 5.2:** Ensure learners follow the curriculum sequentially from assigned level without skipping future lessons  
+**FR 5:** Application must provide a structured curriculum  
+&nbsp;&nbsp;&nbsp;&nbsp;**FR 5.1:** There must be a clear overview of the categories in the curriculum  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**FR 5.1.1:** The course overview must clearly indicate completed, in-progress and locked categories  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**FR 5.1.2:** There must be thematic categories (e.g., greetings, food, directions) for contextual learning   
+&nbsp;&nbsp;&nbsp;&nbsp;**FR 5.2:** Categories must be organised progressively, from basic to advanced topics  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**FR 5.2.1:** Each category must unlock only after prerequisites are completed  
+&nbsp;&nbsp;&nbsp;&nbsp;**FR 5.3:** Categories must include key areas such as fingerspelling (letters), vocabulary (words and phrases) and sentence construction  
+&nbsp;&nbsp;&nbsp;&nbsp;**FR 5.4:** Each lesson in a category must include clear objectives and interactive content  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**FR 5.4.1:** Each lesson must provide realistic, interactive animations that can be rotated and zoomed  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**FR 5.4.2:** There must be general tips and guidance on how to improve overall signing skills  
+&nbsp;&nbsp;&nbsp;&nbsp;**FR 5.5:** Provide a quiz at the end of each category with varied question formats and immediate feedback and scoring  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**FR 5.5.1:** Users must receive immediate feedback and quiz results
 
-<!-- STOPPED HERE -->
-**FR 6:** Application must support real-time feedback and support  
-&nbsp;&nbsp;&nbsp;&nbsp;**FR 6.1:** Users must receive immediate feedback on incorrect signs   
-&nbsp;&nbsp;&nbsp;&nbsp;**FR 6.2:** Application must provide general tips and guidance on how to improve overall signing skills 
+**FR 6:** Application must accommodate learners of all signing experience  
+&nbsp;&nbsp;&nbsp;&nbsp;**FR 6.1:** Include a placement test to assess signing experience level  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**FR 6.1.1:** Beginner learners must be introduced to signing at a steady pace  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**FR 6.1.2:** Advanced learners must be able to skip beginner lessons  
+&nbsp;&nbsp;&nbsp;&nbsp;**FR 6.2:** Ensure learners follow the curriculum sequentially from assigned level without skipping future lessons  
 
-**FR 7:** Users should see their learning progress  
-&nbsp;&nbsp;&nbsp;&nbsp;**FR 7.1:** Application should provide comprehensive progress analysis  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**FR 7.1.1:** The app must show the user's daily streak, total XP and achievements  
-&nbsp;&nbsp;&nbsp;&nbsp;**FR 7.2:** Progress should be presented in a simple, graphical manner  
+**FR 7:** Users must see their learning progress  
+&nbsp;&nbsp;&nbsp;&nbsp;**FR 7.1:** Application must provide comprehensive progress analysis  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**FR 7.1.1:** The app must show the user's daily streak, lessons completed, signs learned, achievements and overall progress  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**FR 7.1.2:** Progress must be presented in a simple, graphical manner  
+&nbsp;&nbsp;&nbsp;&nbsp;**FR 7.2:** Progress must update dynamically after task completion  
 
-**FR 8:** Application must provide a separate review section for previously learned content  
-&nbsp;&nbsp;&nbsp;&nbsp;**FR 8.1:** Review lessons must be organised by category for quick reference  
-&nbsp;&nbsp;&nbsp;&nbsp;**FR 8.2:** Review lessons must be concise and focused on reinforcement, not full re-teaching  
-&nbsp;&nbsp;&nbsp;&nbsp;**FR 8.3:** Review lessons must not affect learner progress
+**FR 8:** Application must provide a built-in game (Sign Surfers)  
+&nbsp;&nbsp;&nbsp;&nbsp;**FR 8.1:** Game content must supplement learning and test sign language knowledge  
+&nbsp;&nbsp;&nbsp;&nbsp;**FR 8.2:** Users must be able to start, pause, replay and track performance in the game at any time  
+&nbsp;&nbsp;&nbsp;&nbsp;**FR 8.3:** The game must allow players to move left, right and jump to navigate obstacles (cars)  
+&nbsp;&nbsp;&nbsp;&nbsp;**FR 8.4:** The game must display the target word that the player is trying to complete  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**FR 8.4.1:** Players must be able to collect ASL fingerspelling signs to form the given words  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**FR 8.4.2:** At random intervals, players must be prompted to input a sign using their device camera as part of completing the word  
+&nbsp;&nbsp;&nbsp;&nbsp;**FR 8.5:** Players must have a limit of three lives per run, with the game ending when all lives are lost  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**FR 8.5.1:** A life must be lost if a player fails to avoid a car  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**FR 8.5.2:** A life must be lost if the player collects an incorrect sign  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**FR 8.5.3:** A life must be lost if the player inputs an incorrect sign via the device camera  
+&nbsp;&nbsp;&nbsp;&nbsp;**FR 8.6:** Scores must be based on the number of correctly completed words and the distance run  
 
-**FR 9:** Application should support multiple dialects of sign language  
-&nbsp;&nbsp;&nbsp;&nbsp;**FR 9.1:** Users must change their preferred dialect in settings  
-&nbsp;&nbsp;&nbsp;&nbsp;**FR 9.2:** Content, translation and feedback should adapt based on the selected dialect  
+**FR 9:** Application must provide a Help and Support section   
+&nbsp;&nbsp;&nbsp;&nbsp;**FR 9.1:** Users must be able to access a Help page containing guides and FAQs  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**FR 9.1.1:** The Help page must be clearly accessible from any page on the app  
+&nbsp;&nbsp;&nbsp;&nbsp;**FR 9.2:** Users must be able to access contact/support options for unresolved issues     
 
-**FR 10:** Application must provide a built-in game to test sign language knowledge apart from lessons  
-&nbsp;&nbsp;&nbsp;&nbsp;**FR 10.1:** The game should include challenges  
-&nbsp;&nbsp;&nbsp;&nbsp;**FR 10.2:** Scores awarded should contribute to overall learner progress  
-&nbsp;&nbsp;&nbsp;&nbsp;**FR 10.3:** Users should be able to replay the game at anytime  
+**FR 10:** Application must support cross-device access as a Progressive Web App (PWA)  
+&nbsp;&nbsp;&nbsp;&nbsp;**FR 10.1:** The app must be installable as a PWA on desktop, tablet and mobile devices  
+&nbsp;&nbsp;&nbsp;&nbsp;**FR 10.2:** The app must adapt layout and functionality responsively to screen sizes and orientations  
+&nbsp;&nbsp;&nbsp;&nbsp;**FR 10.3:** Acceptable loading times and performance must be ensured on all supported devices  
 
 ---
 
