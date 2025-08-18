@@ -52,8 +52,8 @@ Hands UP is an innovative application that bridges the communication gap between
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**FR 1.2.3:** Users must be able to securely log out, clearing session data and returning to the login screen  
 &nbsp;&nbsp;&nbsp;&nbsp;**FR 1.3:** The system must allow users to manage and update their profile  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**FR 1.3.1:** Users must be able to update profile details (name, surname, username, email, password)  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**FR 1.3.1:** Users must be able to upload, change, or remove their profile picture in supported formats (JPG, PNG)  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**FR 1.3.1:** Users must be able to permanently delete their account after confirmation, removing all personal data and learning progress  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**FR 1.3.2:** Users must be able to upload, change, or remove their profile picture in supported formats (JPG, PNG)  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**FR 1.3.3:** Users must be able to permanently delete their account after confirmation, removing all personal data and learning progress  
 
 **FR 2:** Application must allow users to input visual data  
 &nbsp;&nbsp;&nbsp;&nbsp;**FR 2.1:** The system must allow users to provide real-time visual input via device camera with granted permission for translation  
