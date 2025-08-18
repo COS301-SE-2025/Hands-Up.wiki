@@ -325,7 +325,7 @@ The backend will handle data processing, model inference and user management. Th
 **Final Choice: Node.js**<br>
 <u>Justification</u> Makes development and data sharing between frontend and backend easier. Handles many users and real-time interactions smoothly, which fits the need for fast and responsive user experience. Has a strong environment for building APIs and working with PostgreSQL. Since the AI model is built in Python, Node.js can easily integrate with it by calling the FastAPI service when model inference is needed, keeping the system modular and flexible for future updates.
 
-### 5. Hosting 
+<!-- ### 5. Hosting 
 The system will be hosted on a cloud platform to ensure scalability, reliability and easy access for users across different devices. Since the application is a PWA, hosting must support fast, responsive loading and allow features like offline access and real-time updates. The hosting solution should provide high availability, data security, and the ability to scale as the number of users and system complexity grows.
 
 | AWS | Google Cloud Platform | Microsoft Azure | 
@@ -333,7 +333,7 @@ The system will be hosted on a cloud platform to ensure scalability, reliability
 | <u>Pros:</u> Huge range of services, many data centers ensuring low latency and high availability, offers free tier. <br><u>Cons:</u> Complex to set up and learn for beginners. | <u>Pros:</u> Great integration with AL/ML tools, simple interface, strong support for containerized apps. <br><u>Cons:</u> Only offers 3 months 'free'. | <u>Pros:</u> Strong integration with Microsoft tools, wide range of services for AI, database and app hosting. <br><u>Cons:</u> Difficult to learn, expensive, not as advanced as AWS or GCP. |
 
 **Final Choice: AWS**<br>
-<u>Justification</u> Offers a wide range of reliable and scalable services that fit the app’s needs. It supports running the Python AI model, Node.js backend, and PostgreSQL database smoothly. Has a global network of data centers, which helps keep the app fast and available to users. It offers tools for security, monitoring and scaling to make managing the system easier as it grows. Although it can be complex, its flexibility and comprehensive features make it ideal for hosting the application.
+<u>Justification</u> Offers a wide range of reliable and scalable services that fit the app’s needs. It supports running the Python AI model, Node.js backend, and PostgreSQL database smoothly. Has a global network of data centers, which helps keep the app fast and available to users. It offers tools for security, monitoring and scaling to make managing the system easier as it grows. Although it can be complex, its flexibility and comprehensive features make it ideal for hosting the application. -->
 
 ---
 # Deployment Model
