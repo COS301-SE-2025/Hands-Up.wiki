@@ -203,13 +203,83 @@ To ensure system maintainability, it will follow these parameters:
 
 ---
 
-# Architectural Requirements 
+# Architecture Diagram 
+<img src="Images/Architecture_Diagram_3.png" alt="Architecture Diagram" width="800"/>
 
 ---
 
-# Design Patterns
+# Architectural Specification 
 
-State - mode, game, ai model(?)
+## Architectural Design Strategy 
+
+| #  | Requirement   | Why It Matters                                                                                      |
+|----|---------------|---------------------------------------------------------------------------------------------------|
+| Q1 | Usability     | The application needs to be intuitive for both new and experienced signers. A smooth, accessible user interface is critical for learning and daily use. |
+| Q2 | Performance   | The system must deliver real-time sign language translation to be useful. Users expect fast, near-instant responses to their gestures. |
+| Q3 | Availability  | The translation and learning services must be consistently available. Users rely on the system to learn daily and to bridge communication gaps, downtime would disrupt that. |
+| Q4 | Security      | Users' data must be protected including personal information and learning progress. |
+| Q5 | Maintainability | The system architecture should allow for easy updates and improvements. |
+
+| Requirement   | Architectural Strategies                                   | Architectural Pattern                |
+|---------------|------------------------------------------------------------|-------------------------------------|
+| Usability     | - Responsiveness | Micro-Services |
+| Performance   | - Caching<br> - Co-Locate Communicating Resources<br> - Asynchronous Operations | API Gateway |
+| Availability  | - Replication | Circuit Breaker |
+| Security      | - Detect attacks<br> - Resist attacks<br> - Recover from attacks | API Gateway |
+| Maintainability | - Modularity<br> - Low Coupling<br> - Automated Testing | Microkernel<br> Layered Architecture |
+
+
+## Architectural Constraints
+
+### Client Requirement Constraints
+1. **Progressive Web App (PWA):** Must support offline functionality and provide an app-like user experience.
+2. **Real-Time Translation:** Response time must not exceed 200ms.
+3. **Cross-Device Compatibility:** Accessible via all modern browsers on desktop and mobile devices.
+4. **Zero Setup:** No additional installation or configuration required; the app must be usable immediately upon access.
+
+### Deployment Constraints
+1. **Budget Restriction:** Must use free-tier, open-source or relatively inexpensive solutions.
+2. **Cloud-First Approach:** All services must be remotely hosted.
+3. **High Availability:** App must maintain at least 99% uptime.
+4. **Web-Only Platform:** No native mobile apps; browser-based only.
+
+### Technical Constraints
+1. **Camera Access:** Exclusively through browser based APIs.
+2. **AI/ML Model:** Must be hosted remotely.
+3. **Security Compliance:** Must adhere to industry-standard security and privacy regulations.
+4. **Performance:** Must support concurrent usage by multiple users without performance degradation.
+
+---
+
+# Design Patterns  
+
+## 1. State Pattern  
+**Purpose:**  
+The State Pattern is used to manage the different modes and states of the application. Each state is encapsulated as an object that defines its own behavior.  
+
+**Application:**  
+- **App Modes:** The application supports multiple modes such as *Game Mode*, *Learn Mode* and *Translate Mode*. Each mode behaves differently, and the State Pattern allows smooth switching between them.  
+- **Game States:** Within the game (Sign Surfers), the State Pattern manages states like *Playing*, *Paused*, and *Game Over*, ensuring consistent transitions and logic.  
+
+**Benefits:**  
+- Eliminates large conditional blocks.  
+- Makes it easier to add or modify states and modes.  
+- Improves code maintainability.  
+
+## 2. Strategy Pattern  
+**Purpose:**  
+The Strategy Pattern is used to define a family of algorithms (translation models) and make them interchangeable. This allows the system to switch between models dynamically without altering the core translation logic.  
+
+**Application:**  
+- The translation feature uses multiple AI models, each specialised for a specific signing complexity:  
+  - *Alphabet Model* -> recognizes and translates individual letters or a series of letters.  
+  - *Numbers Model* -> recognizes and translates numerical signs.  
+  - *Words Model* -> recognizes and translates complete words or sentences.  
+- The Strategy Pattern allows the app to apply the correct model at runtime.  
+
+**Benefits:**  
+- Provides flexibility to add new models (e.g. for different dialects) easily.  
+- Keeps the translation system modular and extensible.  
 
 ---
 
@@ -267,5 +337,6 @@ The system will be hosted on a cloud platform to ensure scalability, reliability
 
 ---
 # Deployment Model
+<img src="Images/Deployment_Model_3.png" alt="Architecture Diagram" width="800"/>
 
 ---
