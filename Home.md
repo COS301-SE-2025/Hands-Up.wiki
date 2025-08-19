@@ -15,12 +15,12 @@ Here you will find everything you need to understand and use the application.
 ### Demo 3
 - [Software Requirements Specification](SRS_3)
 - [Service Contracts](Service_Contracts_3)
-- [Coding Standards]()
+- [Coding Standards](Coding_Standards_3)
 ### Demo 4
 
 ## 🛠 Usage
-- [User Manual]()
-- [Technical Installation Manual]()
+- [User Manual](https://github.com/COS301-SE-2025/Hands-Up/blob/main/docs/Hands%20UP%20User%20Manual.pdf)
+- [Technical Installation Manual](https://github.com/COS301-SE-2025/Hands-Up/blob/main/docs/Hands%20UP%20Technical%20Installation%20Manual.pdf)
 
 ## 🤝 Contributors
 - [References](References)
