@@ -337,6 +337,14 @@ The system will be hosted on a cloud platform to ensure scalability, reliability
 
 ---
 # Deployment Model
+The application follows a hybrid cloud deployment model, with core services hosted on **Render** and AI models deployed on **Hugging Face Spaces**. 
+
+On Render, the React web app (frontend) provides the user interface, while the Node.js backend API handles business logic, data processing and communication between services. A managed PostgreSQL database on Render stores persistent application data and is accessed securely by the backend.
+
+The AI models, developed in Python, are deployed to Hugging Face Spaces, where they expose inference endpoints. The backend communicates with these endpoints over HTTPS, using secure API tokens stored as environment variables. 
+
+Updates to the application are managed through a CI/CD pipeline: pushing code to GitHub triggers automatic rebuilds and redeployments on both Render and Hugging Face. All components communicate securely via HTTPS.
+
 <img src="Images/Deployment_Model_3.png" alt="Architecture Diagram" width="800"/>
 
 ---
