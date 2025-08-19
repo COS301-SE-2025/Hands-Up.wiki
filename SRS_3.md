@@ -222,7 +222,7 @@ To ensure system maintainability, it will follow these parameters:
 
 | Requirement   | Architectural Strategies                                   | Architectural Pattern                |
 |---------------|------------------------------------------------------------|-------------------------------------|
-| Usability     | - Responsiveness | Micro-Services |
+| Usability     | - Responsiveness | Model-View-Controller |
 | Performance   | - Caching<br> - Co-Locate Communicating Resources<br> - Asynchronous Operations | API Gateway |
 | Availability  | - Replication | Circuit Breaker |
 | Security      | - Detect attacks<br> - Resist attacks<br> - Recover from attacks | API Gateway |
