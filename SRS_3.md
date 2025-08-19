@@ -220,14 +220,22 @@ To ensure system maintainability, it will follow these parameters:
 | Q4 | Security      | Users' data must be protected including personal information and learning progress. |
 | Q5 | Maintainability | The system architecture should allow for easy updates and improvements. |
 
-| Requirement   | Architectural Strategies                                   | Architectural Pattern                |
-|---------------|------------------------------------------------------------|-------------------------------------|
+| Requirement   | Architectural Strategies                                   | Architectural Pattern      |
+|---------------|------------------------------------------------------------|----------------------------|
 | Usability     | - Responsiveness | Model-View-Controller |
 | Performance   | - Caching<br> - Co-Locate Communicating Resources<br> - Asynchronous Operations | API Gateway |
 | Availability  | - Replication | Circuit Breaker |
 | Security      | - Detect attacks<br> - Resist attacks<br> - Recover from attacks | API Gateway |
-| Maintainability | - Modularity<br> - Low Coupling<br> - Automated Testing | Microkernel<br> Layered Architecture |
+| Maintainability | - Modularity<br> - Low Coupling<br> - Automated Testing | Microkernel<br> Service-Oriented Architecture<br> Layered Architecture |
 
+| Architectural Pattern      | Justification              |
+|----------------------------|----------------------------|
+| Layered Architecture | Provides clear separation of concerns which ensures security and maintainability. Communication flows sequentially from one layer to the next preventing direct access to the database or core business logic from the user interface |
+| Service-Oriented Architecture| The backend is structured as a collection of independent, loosely coupled services (e.g. Learning curriculum, User Management and Translation). Each service has a specific responsibility and can be developed, deployed and scaled independently. |
+| Model-View-Controller | It separates the user interface from the application logic and the component handles user input. This separation allows UI updates to be made independently from data logic. |
+| API Gateway | The API Gateway provides a single unified entry point for all client requests. It abstracts the internal service structure, routing requests to the appropriate backend service. It also centralises security controls and ensures requests are handled efficiently. |
+| Circuit Breaker | This pattern prevents a service (translation service) from continuously trying to invoke a dependency that is unresponsive. This prevents the service from making repeated failed requests and allowing it to provide a graceful fallback response to the user. |
+| Microkernel | The AI service is designed with a stable core that handles fundamental AI tasks. Specific sign language models are treated as independent plugins that can be added, updated or replaced without affecting the core AI engine. |
 
 ## Architectural Constraints
 
