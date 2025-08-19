@@ -67,12 +67,12 @@ Hands-Up
 │   ├── utils
 │   └── videos
 └── tests
-│ ├── coverage
-│ ├── mocks
-│ └── unit
-│   ├── api
-│   │ ├── auth
-│   │ ├── learn
-│   │ └── user
-│   └── ui
+  ├── coverage
+  ├── mocks
+  └── unit
+    ├── api
+    │ ├── auth
+    │ ├── learn
+    │ └── user
+    └── ui
 ```
