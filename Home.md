@@ -22,8 +22,5 @@ Here you will find everything you need to understand and use the application.
 - [User Manual]()
 - [Technical Installation Manual]()
 
-## ❓ Help
-- [FAQ]()
-
 ## 🤝 Contributors
 - [References](References)
