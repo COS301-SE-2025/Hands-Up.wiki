@@ -22,25 +22,20 @@ Licensed under Creative Commons Attribution-NonCommercial-ShareAlike
 Additions by Driya Govender  
 Source: [Sketchfab](https://sketchfab.com/3d-models/2016-volkswagen-golf-gti-clubsport-mk7-492301d401ea4fb7bb1cb63e980051d0)
 
-**"2019 Toyota Fortuner"** by David_Holiday  
+**"2021 BMW M4 (G82)"** by OUTPISTON  
+Licensed under Creative Commons Attribution-NonCommercial-ShareAlike   
+Additions by Driya Govender  
+Source: [Sketchfab](https://sketchfab.com/3d-models/2021-bmw-m4-g82-a424d97f850b4b8e87a112cd0149a8c1)
+
+**"1992 BMW M3 (E30)"** by OUTPISTON  
+Licensed under Creative Commons Attribution-NonCommercial-ShareAlike  
+Additions by Driya Govender  
+Source: [Sketchfab](https://sketchfab.com/3d-models/1992-bmw-m3-e30-f9ff95e5113a47dfb86a31ccc87e3100)
+
+**"Generic passenger car pack"** by Comrade1280  
 Licensed under Creative Commons Attribution  
 Additions by Driya Govender  
-Source: [Sketchfab](https://sketchfab.com/3d-models/2019-toyota-fortuner-e5956757c58146d2a00921aa17b7750f)
-
-**"2022 Toyota Hilux"** by BHP3D  
-Licensed under Creative Commons Attribution  
-Modifications by Driya Govender  
-Source: [Sketchfab](https://sketchfab.com/3d-models/2022-toyota-hilux-82bd37c5065040098fb0b86e07fcb959)
-
-**"2017-2020 Suzuki Swift (VI)"** by BloxBloger  
-Licensed under Creative Commons Attribution-NonCommercial  
-Additions by Driya Govender  
-Source: [Sketchfab](https://sketchfab.com/3d-models/2017-2020-suzuki-swift-vi-18a4e224353148f1868c6a56ea9a587e)
-
-**"Peugeot 207"**  
-Licensed under Royalty-Free License  
-Additions by Driya Govender  
-Source: [BlenderKit](https://www.blenderkit.com/asset-gallery-detail/4038a9b5-9bf3-44ad-acbc-4083c8c2a5a7/)
+Source: [Sketchfab](https://sketchfab.com/3d-models/generic-passenger-car-pack-20f9af9b8a404d5cb022ac6fe87f21f5)
 
 ---
 
@@ -49,9 +44,5 @@ Source: [BlenderKit](https://www.blenderkit.com/asset-gallery-detail/4038a9b5-9b
 **"Road 005"** from AmbientCG  
 Licensed under the Creative Commons CC0 1.0 Universal License  
 Source: [AmbientCG](https://ambientcg.com/a/Road005)
-
-**"Grass 005"** from AmbientCG  
-Licensed under the Creative Commons CC0 1.0 Universal License  
-Source: [AmbientCG](https://ambientcg.com/a/Grass005)
 
 ---
