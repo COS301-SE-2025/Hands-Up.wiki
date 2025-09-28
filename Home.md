@@ -17,6 +17,9 @@ Here you will find everything you need to understand and use the application.
 - [Service Contracts](Service_Contracts_3)
 - [Coding Standards](Coding_Standards_3)
 ### Demo 4
+- [Software Requirements Specification](SRS_4)
+- [Service Contracts](Service_Contracts_4)
+- [Coding Standards](Coding_Standards_3)
 
 ## 🛠 Usage
 - [User Manual](https://github.com/COS301-SE-2025/Hands-Up/blob/main/docs/Hands%20UP%20User%20Manual.pdf)
