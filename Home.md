@@ -26,4 +26,5 @@ Here you will find everything you need to understand and use the application.
 - [Technical Installation Manual](https://github.com/COS301-SE-2025/Hands-Up/blob/main/docs/Hands%20UP%20Technical%20Installation%20Manual.pdf)
 
 ## 🤝 Contributors
+- [Contributions](Contributions)
 - [References](References)
