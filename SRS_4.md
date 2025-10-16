@@ -335,6 +335,6 @@ The AI models, developed in Python, are deployed to Hugging Face Spaces, where t
 
 Updates to the application are managed through a CI/CD pipeline: pushing code to GitHub triggers automatic rebuilds and redeployments on both Render and Hugging Face. All components communicate securely via HTTPS.
 
-<img src="Images/Deployment_Model_4.png" alt="Deployment Diagram" width="400"/>
+<img src="Images/Deployment_Diagram.png" alt="Deployment Diagram" width="400"/>
 
 ---
